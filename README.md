@@ -2,7 +2,8 @@
 
 > **Interactive 3D spatial room visualizer and live product placement sandbox.**
 
-🔗 **Live Portfolio & Sandboxes:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://roomscale-3d-room-vi-oi7q.bolt.host)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
 **RoomScale** demonstrates spatial commerce UX—allowing shoppers and interior planners to configure room dimensions, place catalog items in 3D space, and preview fit and aesthetic combinations before purchase.
